@@ -24,3 +24,4 @@ model.summary(x, y)       # {'intercept': ..., 'slope': ..., 'R2': ..., 'std_err
 
 ## License
 [MIT](https://choosealicense.com/licenses/mit/)
+# icpc26
